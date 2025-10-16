@@ -1,0 +1,6 @@
+{
+    "scripts": {
+      "backend": "cd backend-api && ./venv/bin/python main.py",
+      "mobile": "cd mobile && npm run ios"
+    }
+}
